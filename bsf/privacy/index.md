@@ -29,9 +29,16 @@ Tournament administrators sign in with an email address and password to manage t
 
 The App caches tournament content (caddie book, venue info, announcements) locally on your device using an SQLite database. This data is stored only on your device and is used to provide offline access at the tournament venue.
 
+### Analytics Data
+
+We use Firebase Analytics (Google) to understand how the App is used, such as which screens are viewed and which features are popular. This data is aggregated and does not identify individual users. No personal information is collected through analytics.
+
+### Crash Reporting
+
+We use Firebase Crashlytics (Google) to detect and fix app crashes. Crash reports include device type, operating system version, and crash stack traces. No personal information is included in crash reports.
+
 ### Information We Do Not Collect
 
-- We do not collect analytics or usage data
 - We do not track your location
 - We do not use advertising identifiers
 - We do not collect personal information from regular (non-admin) users
@@ -44,12 +51,16 @@ The App caches tournament content (caddie book, venue info, announcements) local
 | FCM push notification token | Delivering tournament announcements to your device |
 | Admin email and password | Authenticating tournament administrators for content management |
 | Cached tournament content | Providing offline access to caddie book, venue info, and announcements |
+| Aggregated analytics data | Understanding app usage to improve the experience |
+| Crash reports | Identifying and fixing app crashes |
 
 ## Third-Party Services
 
 The App uses the following third-party services:
 
 - **Firebase Cloud Messaging (Google)** — Push notification delivery. [Google Privacy Policy](https://policies.google.com/privacy)
+- **Firebase Analytics (Google)** — Aggregated usage analytics (screen views, feature usage). No personal data collected.
+- **Firebase Crashlytics (Google)** — Crash reporting (device type, OS version, stack traces). No personal data included.
 - **Supabase** — Backend database, authentication, and file storage. [Supabase Privacy Policy](https://supabase.com/privacy)
 
 These services may collect limited technical data (such as IP addresses) as part of their normal operations. Please refer to their respective privacy policies for details.
@@ -63,7 +74,7 @@ These services may collect limited technical data (such as IP addresses) as part
 ## Data Deletion
 
 - **Regular users:** Clear all locally stored data from the App's Settings screen (Settings → Clear Cache). Uninstalling the App removes all local data. FCM tokens are automatically invalidated upon uninstall.
-- **Admin users:** Contact us at the email below to request deletion of your admin account and associated data.
+- **Admin users:** Delete your account directly from the App (Settings → Delete Account). This permanently removes your admin account, role, and associated data. You may also contact us at the email below.
 
 ## Data Security
 
